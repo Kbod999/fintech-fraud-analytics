@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local data and generated outputs
+data/raw/*.csv
+data/processed/*.db
+data/processed/*.sqlite
+data/processed/*-journal
+data/processed/*.csv
+data/processed/.active_db_path
+reports/*.html
+reports/figures/*.png
+reports/figures/*.html
+reports/tables/*.csv
+.matplotlib-cache/
+
+# Kaggle credentials should never be committed
+kaggle.json
+.env
